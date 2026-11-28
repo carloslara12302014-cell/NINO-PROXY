@@ -1,5 +1,9 @@
 # NINO Proxy
 
+## Open the app
+
+[Open NINO Proxy](https://carloslara12302014-cell.github.io/NINO-PROXY/)
+
 ## GitHub Pages interface
 
 The static interface is available from `index.html`. It includes a search/URL
