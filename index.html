@@ -4,10 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nino Proxy</title>
-    <link rel="stylesheet" href="styles.css?v=9" />
+    <meta name="theme-color" content="#050b2c" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon-192.png" />
+    <link rel="stylesheet" href="styles.css?v=10" />
   </head>
   <body>
     <main class="proxy">
+      <button class="download-app" id="download-app" type="button" hidden>Download app</button>
       <form class="search" id="search-form" autocomplete="off">
         <input id="search-input" type="text" placeholder="Search or enter a URL" aria-label="Search or enter a URL" />
         <button type="submit" aria-label="Go">
@@ -60,6 +64,6 @@
         </a>
       </section>
     </main>
-    <script src="app.js?v=9"></script>
+    <script src="app.js?v=10"></script>
   </body>
 </html>
