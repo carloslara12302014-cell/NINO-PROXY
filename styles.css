@@ -40,7 +40,7 @@ body::after {
 .proxy {
   position: relative;
   z-index: 1;
-  width: min(1440px, calc(100% - 60px));
+  width: min(1400px, calc(100% - 280px));
   margin: 0 auto;
   padding-top: 112px;
   text-align: center;
