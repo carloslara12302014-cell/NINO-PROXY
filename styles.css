@@ -40,7 +40,7 @@ body::after {
 .proxy {
   position: relative;
   z-index: 1;
-  width: min(1050px, calc(100% - 40px));
+  width: min(1340px, calc(100% - 40px));
   margin: 0 auto;
   padding-top: 112px;
   text-align: center;
@@ -50,7 +50,7 @@ body::after {
   display: grid;
   grid-template-columns: 1fr 44px;
   align-items: center;
-  width: min(820px, 78%);
+  width: min(820px, 68%);
   height: 82px;
   margin: 0 auto 63px;
   border: 1px solid rgba(255,255,255,.12);
@@ -92,7 +92,7 @@ body::after {
 .tiles {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 40px 28px;
+  gap: 38px 28px;
   align-items: center;
   max-width: 1460px;
   margin: 0 auto;
@@ -103,7 +103,7 @@ body::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 128px;
+  height: 130px;
   border-radius: 28px;
   color: #fff;
   text-decoration: none;
@@ -114,9 +114,7 @@ body::after {
 }
 
 .tile:hover { transform: translateY(-5px) scale(1.015); filter: brightness(1.08); }
-.tile:nth-child(n+6) { width: 84%; justify-self: center; }
-.tile:nth-child(6) { justify-self: end; }
-.tile:nth-child(10) { justify-self: start; }
+.tile:nth-child(n+6) { width: 100%; justify-self: center; }
 
 .google { background: #fff; }
 .google-logo { font-family: Arial, sans-serif; font-size: 40px; letter-spacing: -4px; }
