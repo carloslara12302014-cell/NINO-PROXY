@@ -16,27 +16,6 @@ body {
     linear-gradient(145deg, #050b2c 0%, #090a29 55%, #17102f 100%);
 }
 
-body::before,
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-}
-
-body::before {
-  opacity: .18;
-  background-image:
-    radial-gradient(circle, rgba(255,255,255,.9) 0 1px, transparent 1.5px),
-    radial-gradient(circle, rgba(191,205,255,.7) 0 1px, transparent 1.5px);
-  background-size: 170px 130px, 230px 190px;
-  background-position: 28px 38px, 80px 110px;
-}
-
-body::after {
-  background: linear-gradient(90deg, rgba(49, 13, 93, .15), transparent 30%, transparent 70%, rgba(49, 13, 93, .18));
-}
-
 .proxy {
   position: relative;
   z-index: 1;
@@ -55,7 +34,7 @@ body::after {
   margin: 0 auto 64px;
   border: 1px solid rgba(255,255,255,.12);
   border-bottom: 2px solid rgba(255,255,255,.18);
-  border-radius: 21px;
+  border-radius: 8px;
   background: rgba(5, 7, 21, .88);
   box-shadow: 0 14px 35px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.05);
   animation: search-in .65s cubic-bezier(.2,.8,.2,1) both;
@@ -81,7 +60,7 @@ body::after {
   height: 44px;
   margin-right: 12px;
   border: 0;
-  border-radius: 50%;
+  border-radius: 6px;
   background: transparent;
   color: #7d8197;
   cursor: pointer;
@@ -107,7 +86,7 @@ body::after {
   height: 130px;
   overflow: hidden;
   padding: 0;
-  border-radius: 28px;
+  border-radius: 16px;
   color: #fff;
   text-decoration: none;
   font-size: 38px;
