@@ -11,8 +11,9 @@ body {
   margin: 0;
   overflow-x: hidden;
   background:
-    linear-gradient(rgba(5, 8, 35, .10), rgba(5, 8, 35, .10)),
-    url("reference.png") center / cover fixed no-repeat;
+    radial-gradient(ellipse at 50% 91%, rgba(211, 95, 255, .55) 0%, rgba(123, 55, 205, .32) 16%, transparent 35%),
+    radial-gradient(ellipse at 30% 93%, rgba(91, 80, 245, .28), transparent 24%),
+    linear-gradient(145deg, #050b2c 0%, #090a29 55%, #17102f 100%);
 }
 
 body::before,
@@ -39,7 +40,7 @@ body::after {
 .proxy {
   position: relative;
   z-index: 1;
-  width: min(1450px, calc(100% - 120px));
+  width: min(1450px, calc(100% - 90px));
   margin: 0 auto;
   padding-top: 112px;
   text-align: center;
