@@ -1,4 +1,9 @@
-# Python HTTP Proxy
+# NINO Proxy
+
+## GitHub Pages interface
+
+The static interface is available from `index.html`. It includes a search/URL
+bar and popular-site tiles inspired by the reference design.
 
 A small forward proxy for HTTP and HTTPS traffic. By default it listens only on
 localhost and blocks private, loopback, and link-local destination addresses.

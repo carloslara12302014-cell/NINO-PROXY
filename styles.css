@@ -1,0 +1,189 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 50% 90%, rgba(200, 48, 255, .42), transparent 24%),
+    radial-gradient(circle at 22% 90%, rgba(90, 40, 255, .18), transparent 28%),
+    linear-gradient(180deg, #060c2b 0%, #090b26 58%, #17102c 100%);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  opacity: .7;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.9) 0 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(191,205,255,.7) 0 1px, transparent 1.5px);
+  background-size: 170px 130px, 230px 190px;
+  background-position: 28px 38px, 80px 110px;
+}
+
+body::after {
+  background: linear-gradient(90deg, rgba(49, 13, 93, .15), transparent 30%, transparent 70%, rgba(49, 13, 93, .18));
+}
+
+.proxy {
+  position: relative;
+  z-index: 1;
+  width: min(1050px, calc(100% - 40px));
+  margin: 0 auto;
+  padding-top: 112px;
+  text-align: center;
+}
+
+.search {
+  display: grid;
+  grid-template-columns: 1fr 44px;
+  align-items: center;
+  width: min(820px, 78%);
+  height: 82px;
+  margin: 0 auto 63px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-bottom: 2px solid rgba(255,255,255,.18);
+  border-radius: 21px;
+  background: rgba(5, 7, 21, .88);
+  box-shadow: 0 14px 35px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+.search input {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 0 25px 0 40px;
+  background: transparent;
+  color: #eef1ff;
+  font-size: 21px;
+  text-align: center;
+}
+
+.search input::placeholder { color: #6e7284; }
+
+.search button {
+  width: 44px;
+  height: 44px;
+  margin-right: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #7d8197;
+  cursor: pointer;
+}
+
+.search button:hover { color: #fff; background: rgba(255,255,255,.07); }
+.search svg { width: 27px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px 28px;
+  align-items: center;
+  max-width: 1460px;
+  margin: 0 auto;
+  text-align: initial;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 128px;
+  border-radius: 28px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 38px;
+  font-weight: 800;
+  box-shadow: 0 15px 28px rgba(0,0,0,.23);
+  transition: transform .16s ease, filter .16s ease;
+}
+
+.tile:hover { transform: translateY(-5px) scale(1.015); filter: brightness(1.08); }
+.tile:nth-child(n+6) { width: 84%; justify-self: center; }
+.tile:nth-child(6) { justify-self: end; }
+.tile:nth-child(10) { justify-self: start; }
+
+.google { background: #fff; }
+.google-logo { font-family: Arial, sans-serif; font-size: 40px; letter-spacing: -4px; }
+.google-logo b { font-style: normal; }
+.blue { color: #4285f4; } .red { color: #ea4335; } .yellow { color: #fbbc05; } .green { color: #34a853; }
+
+.youtube { background: #fdfdfd; color: #111; }
+.yt-icon { position: relative; width: 48px; height: 34px; margin-right: 7px; border-radius: 10px; background: #ff0033; }
+.yt-icon i { position: absolute; left: 20px; top: 9px; width: 0; height: 0; border-top: 8px solid transparent; border-bottom: 8px solid transparent; border-left: 12px solid #fff; }
+
+.spotify { background: #0fc65b; }
+.spotify-icon { position: relative; width: 43px; height: 43px; margin-right: 9px; border-radius: 50%; border: 5px solid #fff; }
+.spotify-icon i { position: absolute; left: 6px; width: 23px; height: 11px; border-top: 3px solid #fff; border-radius: 50%; }
+.spotify-icon i:nth-child(1) { top: 7px; } .spotify-icon i:nth-child(2) { top: 15px; width: 21px; } .spotify-icon i:nth-child(3) { top: 22px; width: 19px; }
+
+.discord { background: #5865f2; }
+.discord-icon { position: relative; width: 47px; height: 38px; margin-right: 10px; border-radius: 50% 50% 45% 45%; background: #fff; clip-path: polygon(10% 20%, 28% 3%, 72% 3%, 90% 20%, 100% 85%, 72% 70%, 67% 80%, 33% 80%, 28% 70%, 0 85%); }
+.discord-icon i { position: absolute; z-index: 1; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: #5865f2; }
+.discord-icon i:first-child { left: 12px; } .discord-icon i:last-child { right: 12px; }
+
+.chatgpt { background: #0faaa6; }
+.chat-icon { margin-right: 9px; font-size: 50px; font-weight: 400; transform: rotate(20deg); }
+
+.geforce { flex-direction: column; background: #75ad00; font-size: 23px; line-height: 1.05; }
+.geforce-mark { font-size: 13px; margin-bottom: 4px; }
+.geforce strong { font-size: 24px; }
+
+.github { background: #050505; }
+.github-mark { font-size: 39px; margin-right: 8px; }
+
+.twitch { background: #7040e8; }
+.twitch-icon { margin-right: 8px; font-size: 44px; text-shadow: 3px 3px 0 #fff; }
+
+.espn { background: #b61c22; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-style: italic; font-size: 54px; transform: skew(-7deg); }
+.espn span { padding: 3px 17px 7px; border: 5px solid #fff; border-right: 0; border-left: 0; text-shadow: 2px 2px 0 #650000; }
+
+.tiktok { background: #09090d; }
+.tiktok-icon { margin-right: 8px; color: #fff; font-size: 50px; text-shadow: -3px 0 #25f4ee, 3px 0 #fe2c55; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 980px) {
+  .proxy { width: min(780px, calc(100% - 28px)); padding-top: 70px; }
+  .search { width: 82%; height: 68px; margin-bottom: 45px; }
+  .tiles { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .tile, .tile:nth-child(n+6) { width: 100%; justify-self: stretch; height: 112px; }
+}
+
+@media (max-width: 580px) {
+  .proxy { width: calc(100% - 24px); padding-top: 40px; }
+  .search { width: 100%; height: 58px; margin-bottom: 28px; }
+  .search input { font-size: 16px; padding-left: 18px; }
+  .tiles { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .tile { height: 92px; border-radius: 20px; font-size: 25px; }
+  .google-logo { font-size: 29px; }
+  .youtube { font-size: 24px; } .yt-icon { width: 38px; height: 27px; }
+  .spotify { font-size: 24px; }
+  .geforce strong { font-size: 17px; }
+  .espn { font-size: 38px; }
+}
