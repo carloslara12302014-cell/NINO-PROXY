@@ -14,5 +14,5 @@ form.addEventListener("submit", (event) => {
   } else {
     destination = `https://www.google.com/search?q=${encodeURIComponent(value)}`;
   }
-  window.open(destination, "_blank", "noopener,noreferrer");
+  window.location.assign(destination);
 });
