@@ -10,30 +10,51 @@ body {
   min-height: 100vh;
   margin: 0;
   overflow-x: hidden;
-  background: #050a29 url("reference-full.png") center / 100% 100% no-repeat;
+  background:
+    radial-gradient(ellipse at 50% 91%, rgba(211, 95, 255, .55) 0%, rgba(123, 55, 205, .32) 16%, transparent 35%),
+    radial-gradient(ellipse at 30% 93%, rgba(91, 80, 245, .28), transparent 24%),
+    linear-gradient(145deg, #050b2c 0%, #090a29 55%, #17102f 100%);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  opacity: .18;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.9) 0 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(191,205,255,.7) 0 1px, transparent 1.5px);
+  background-size: 170px 130px, 230px 190px;
+  background-position: 28px 38px, 80px 110px;
 }
 
 .proxy {
   position: relative;
   z-index: 1;
-  width: 100%;
-  height: 100vh;
-  margin: 0;
+  width: min(1450px, calc(100% - 90px));
+  height: auto;
+  margin: 0 auto;
+  padding-top: 112px;
+  text-align: center;
 }
 
 .search {
-  position: absolute;
-  left: 23.6%;
-  top: 14.8%;
   display: grid;
   grid-template-columns: 1fr 44px;
   align-items: center;
-  width: 48.8%;
-  height: 10.3%;
-  margin: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
+  width: min(820px, 68%);
+  height: 82px;
+  margin: 0 auto 64px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-bottom: 2px solid rgba(255,255,255,.18);
+  border-radius: 21px;
+  background: rgba(5,7,21,.88);
+  box-shadow: 0 14px 35px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.05);
 }
 
 .search input {
@@ -46,12 +67,11 @@ body {
   background: transparent;
   color: #eef1ff;
   font-size: 21px;
-  text-align: left;
-  color: transparent;
-  caret-color: transparent;
+  text-align: center;
+  color: #eef1ff;
 }
 
-.search input::placeholder { color: transparent; }
+.search input::placeholder { color: #6e7284; }
 
 .search button {
   width: 44px;
@@ -68,14 +88,11 @@ body {
 .search svg { width: 27px; fill: none; stroke: currentColor; stroke-width: 1.6; }
 
 .tiles {
-  position: absolute;
-  left: 8.2%;
-  top: 31.7%;
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  width: 84.7%;
-  height: 37%;
-  gap: 4.5% 1.55%;
+  gap: 36px 28px;
+  width: 100%;
+  height: auto;
   margin: 0 auto;
 }
 
@@ -83,20 +100,25 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100%;
+  height: 130px;
   overflow: hidden;
   padding: 0;
   border-radius: 16px;
-  color: transparent;
+  color: #fff;
   text-decoration: none;
   font-size: 38px;
   font-weight: 800;
-  box-shadow: none;
+  box-shadow: 0 15px 28px rgba(0,0,0,.23);
   transition: transform .16s ease, filter .16s ease;
   animation: tile-in .55s cubic-bezier(.2,.8,.2,1) both;
 }
 
-.tile img { display: none; }
+.tile img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: fill;
+}
 
 .tile:nth-child(1) { animation-delay: .08s; }
 .tile:nth-child(2) { animation-delay: .13s; }
